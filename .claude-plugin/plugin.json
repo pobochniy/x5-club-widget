@@ -1,0 +1,7 @@
+{
+  "name": "x5-grechka-widget",
+  "version": "0.1.0",
+  "description": "Сколько съел твой Клод: токены за день в пачках гречки и других продуктах",
+  "author": { "name": "x5" },
+  "types": "./types/index.d.ts"
+}

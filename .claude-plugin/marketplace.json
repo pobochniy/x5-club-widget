@@ -1,0 +1,13 @@
+{
+  "name": "x5-grechka-widget",
+  "description": "Виджет «Х5 Клуба»: токены Клода в гречке и других продуктах",
+  "owner": {
+    "name": "x5"
+  },
+  "plugins": [
+    {
+      "name": "x5-grechka-widget",
+      "source": "./"
+    }
+  ]
+}
