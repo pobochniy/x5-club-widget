@@ -1,0 +1,6 @@
+{
+  "name": "x5-club-widget",
+  "private": true,
+  "type": "module",
+  "description": "Виджет «Х5 Клуба» + адаптация для моста Claude Code mods в DSH (dsh/)"
+}
